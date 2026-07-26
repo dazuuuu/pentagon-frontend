@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #F9F6F0;
+    color: #2D3A22;
+  }
+  
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+/* Geometric Balance Theme Variables */
+:root {
+  --color-terracotta: #C1663E;
+  --color-terracotta-dark: #A8522B;
+  --color-savanna-green: #2D3A22;
+  --color-savanna-light: #3E4D31;
+  --color-sand: #F9F6F0;
+  --color-sand-muted: #EFE8DD;
+  --color-ochre: #E8C07D;
+  --color-border: #D4CDC3;
+}
+
+.bg-sand {
+  background-color: var(--color-sand);
+}
+
+.bg-sand-muted {
+  background-color: var(--color-sand-muted);
+}
+
+.bg-terracotta {
+  background-color: var(--color-terracotta);
+}
+
+.bg-terracotta-dark {
+  background-color: var(--color-terracotta-dark);
+}
+
+.text-terracotta {
+  color: var(--color-terracotta);
+}
+
+.border-terracotta {
+  border-color: var(--color-terracotta);
+}
+
+.bg-savanna {
+  background-color: var(--color-savanna-green);
+}
+
+.text-savanna {
+  color: var(--color-savanna-green);
+}
+
+.text-ochre {
+  color: var(--color-ochre);
+}
+
+.bg-ochre {
+  background-color: var(--color-ochre);
+}
+
+.border-geometric {
+  border-color: var(--color-border);
+}
+
+/* Hide scrollbar for clean horizontal scrolling */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

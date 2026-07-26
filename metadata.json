@@ -1,0 +1,6 @@
+{
+  "name": "Pentagon Quest Safaris & Cultural Tours",
+  "description": "Official marketing and enquiry web platform for Pentagon Quest authentic Kenyan safaris, Maasai Mara game drives, luxury Diani coastal getaways, and cultural journeys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
